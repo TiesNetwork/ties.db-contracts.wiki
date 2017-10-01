@@ -2,10 +2,10 @@
 
 The contract implements TIE token. Supports ERC20 and ERC223 standards. Deployed to mainnet at address: 0x999967e2ec8a74b7c8e9db19e039d920b31d39d0 and can be viewed on Etherscan at: https://etherscan.io/token/0x999967e2ec8a74b7c8e9db19e039d920b31d39d0
 
-Name: TieToken
-Symbol: TIE
-Maximum total supply: 200 mln TIEs
-Decimals: 18 (the minimal fraction is 10^-18 TIE)
+* Name: TieToken
+* Symbol: TIE
+* Maximum total supply: 200 mln TIEs
+* Decimals: 18 (the minimal fraction is 10^-18 TIE)
 
 # API
 
