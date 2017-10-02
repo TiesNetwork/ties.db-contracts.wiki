@@ -25,6 +25,12 @@ Contract is deployed to mainnet at address: 0x5070832e17e2042754ccd86f28b9d21fcb
 
 Allows to buy tokens to another address `to`, not to the sender address. This works only when `isOpen()` returns true.
 
+`function buyAlt(address to, uint etherAmount, string _txHash) onlyRobot`
+
+Used to buy tokens equivalent to `etherAmount` for altcoins to address `to`. Robot account calls it when payment in other currency arrives. `_txHash` should contain stringified reference to original altcoin transaction.
+
+
+
 # Events
 
 `event AltBuy(address holder, uint tokens, string txHash)`
