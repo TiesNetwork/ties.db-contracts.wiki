@@ -21,6 +21,32 @@ Contract is deployed to mainnet at address: 0x5070832e17e2042754ccd86f28b9d21fcb
 
 `function getTokensAmount(uint etherVal) constant returns (uint)` - returns number of TIE tokens including current bonus that will be issued for payment of `etherVal` ETH. Value returned is the number of 10^-18 fractions of TIE tokens.
 
+# Events
+
+`event AltBuy(address holder, uint tokens, string txHash)`
+
+Fires when `holder` buys `tokens` TIEs for bitcoin or another altcoin. `txHash` contains hex-encoded hash of original transaction, most commonly in bitcoin blockchain.
+ 
+`event Buy(address holder, uint tokens)`
+
+Fires when `holder` buys `tokens` TIEs for Ether.
+
+`event RunSale()`
+
+Fires when Token Sale becomes active
+
+`event PauseSale()`
+
+Fires when token sale pauses
+
+`event FinishSale()`
+
+Fires once when token sale is finalized. This is the last event than can be emitted buy this contract. After that it is destroyed.
+
+`event PriceSet(uint weiPerTIE)`
+
+Fires when price of TIE in wei has been set. This is done about once in three hours based on the current ETH rate from coinmarketcap.com.
+
 # Interactive demo
 The above functions can be called interactively at https://etherscan.io/address/0x5070832e17e2042754ccd86f28b9d21fcb0e1567#readContract 
 
