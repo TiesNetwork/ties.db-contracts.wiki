@@ -21,6 +21,10 @@ Contract is deployed to mainnet at address: 0x5070832e17e2042754ccd86f28b9d21fcb
 
 `function getTokensAmount(uint etherVal) constant returns (uint)` - returns number of TIE tokens including current bonus that will be issued for payment of `etherVal` ETH. Value returned is the number of 10^-18 fractions of TIE tokens.
 
+`function buy(address to) onlyOpen payable`
+
+Allows to buy tokens to another address `to`, not to the sender address. This works only when `isOpen()` returns true.
+
 # Events
 
 `event AltBuy(address holder, uint tokens, string txHash)`
